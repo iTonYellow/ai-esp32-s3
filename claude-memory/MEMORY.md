@@ -1,0 +1,6 @@
+- [Prefers Thai](prefers-thai.md) — reply in Thai by default
+- [น้องตุ๊กกี้ UI canvas](tukkie-ui-canvas.md) — claude.ai link to the 8-bit robot screen designs
+- [Claude quota widget (deferred)](claude-quota-widget-deferred.md) — later: Mac agent → Cloudflare Worker → ESP32 quota bars
+- [Minimize RAM/CPU](minimize-ram-cpu.md) — every firmware feature must use as little ESP32 RAM/CPU as possible
+- [Tukkie OTA on R2](tukkie-ota-r2.md) — bucket tukkie-ota + public r2.dev URL, no secrets in uploads
+- [Tukkie pending work](tukkie-pending-work.md) — what's left + open decisions as of 2026-12-12; read when resuming
