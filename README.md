@@ -2,8 +2,7 @@
 
 ผู้ช่วยเสียงตั้งโต๊ะภาษาไทยบนบอร์ด ES3C35P (ESP32-S3) คุยผ่าน Gemini Live
 
-repo นี้เก็บเอกสาร สคริปต์ทดสอบ และค่าที่ Claude Code ใช้ ส่วนโค้ดเฟิร์มแวร์อยู่อีก repo หนึ่ง:
-[iTonYellow/tukkie-firmware](https://github.com/iTonYellow/tukkie-firmware) (branch `tukkie`)
+repo นี้เก็บเอกสาร สคริปต์ทดสอบ และค่าที่ Claude Code ใช้ ส่วนโค้ดเฟิร์มแวร์อยู่อีก repo หนึ่ง (branch `tukkie`) ในโฟลเดอร์ `firmware/`
 
 | โฟลเดอร์ | มีอะไร |
 |---|---|
@@ -25,9 +24,9 @@ repo นี้เก็บเอกสาร สคริปต์ทดสอ�
    ```
 2. **clone ทั้งสอง repo** โดยให้เฟิร์มแวร์อยู่ในโฟลเดอร์ `firmware/` ข้างใน
    ```sh
-   git clone https://github.com/iTonYellow/tukkie-project.git ai-esp32-s3
+   git clone <URL repo เอกสาร> ai-esp32-s3
    cd ai-esp32-s3
-   git clone https://github.com/iTonYellow/tukkie-firmware.git firmware
+   git clone -b tukkie <URL repo เฟิร์มแวร์> firmware
    cd firmware && git remote add upstream https://github.com/78/xiaozhi-esp32.git
    ```
 3. **build ครั้งแรก** ไฟล์ `sdkconfig` ไม่ได้เก็บใน git จึงต้องสร้างจาก `sdkconfig.defaults.tukkie` ก่อน ครั้งต่อไปใช้ `idf.py build` ได้เลย

@@ -6,8 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **น้องตุ๊กกี้ (Tukkie)**: a Thai desk voice assistant on the ES3C35P board (ESP32-S3, 3.5" 320×480 touch LCD used landscape 480×320, mic, speaker). The user talks Thai; Gemini Live answers in Thai voice.
 
-- `firmware/`: a fork of xiaozhi-esp32 (C++/ESP-IDF). It is its own git repo: our work is on branch `tukkie`, pushed to `origin` = private `iTonYellow/tukkie-firmware`; remote `upstream` is xiaozhi.
-- The project root is a separate private repo `iTonYellow/tukkie-project` (it ignores `firmware/` and `.env`). `README.md` there has the new-machine setup steps. `claude-memory/` is a copy of Claude's memory for this project: when a memory changes, copy it there too.
+- `firmware/`: a fork of xiaozhi-esp32 (C++/ESP-IDF). It is its own git repo: our work is on branch `tukkie`; remote `upstream` is xiaozhi. No push remote yet: the user will name the repo; never create or pick one yourself.
+- The project root is a separate local git repo (it ignores `firmware/` and `.env`), no remote yet. `README.md` has the new-machine setup steps. `claude-memory/` is a copy of Claude's memory for this project: when a memory changes, copy it there too.
 - `firmware/AGENTS.md`: xiaozhi's rules for the core code (board chain, state machine, threading, what not to edit). Read it before touching anything outside `main/display/tukkie/`.
 - `docs/intent/nong-tukkie.md`: confirmed goals and decisions. `docs/plan/firmware-plan.md`: step plan, baseline sizes, design notes. `docs/plan/gemini-live-ws.md`: the Gemini Live WebSocket wire format as verified.
 - `tools/gemini-live-test/`: Python probes run on the Mac against the real Gemini Live API (`uv run <script>.py`, key in `tools/gemini-live-test/.env` as `GEMINI_API_KEY`). Use them to verify API behaviour (function calls, VAD, transcription) before changing firmware.

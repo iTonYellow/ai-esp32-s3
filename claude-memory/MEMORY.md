@@ -4,3 +4,4 @@
 - [Minimize RAM/CPU](minimize-ram-cpu.md) — every firmware feature must use as little ESP32 RAM/CPU as possible
 - [Tukkie OTA on R2](tukkie-ota-r2.md) — bucket tukkie-ota + public r2.dev URL, no secrets in uploads
 - [Tukkie pending work](tukkie-pending-work.md) — what's left + open decisions as of 2026-12-12; read when resuming
+- [Ask before push target](ask-before-push-target.md) — never create/choose a git repo to push to without asking which one
