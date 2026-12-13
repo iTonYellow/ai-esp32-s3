@@ -8,7 +8,7 @@ metadata:
   modified: 2026-12-13T09:21:19.834Z
 ---
 
-State on 2026-12-12: firmware branch `tukkie`, everything committed (last: 15d4e3a OTA over Wi-Fi). Not pushed anywhere (only remote is xiaozhi `upstream`); suggested a private backup repo, not decided.
+State on 2026-12-12: firmware branch `tukkie`, everything committed (last: 15d4e3a OTA over Wi-Fi). Since 2026-12-13 backed up: firmware branch `tukkie` → private `iTonYellow/tukkie-firmware` (origin); project root (docs, tools, CLAUDE.md, skills, claude-memory/ copy) → private `iTonYellow/tukkie-project`. Fresh clone builds with `sdkconfig.defaults.tukkie` (verified identical sdkconfig + build OK).
 
 Waiting on the board (user must plug in USB):
 1. Flash 1.0.0 by USB (last cable flash), then end-to-end OTA test: release a test 1.0.1 with `tukkie_tools/release.py` (uploads to the public bucket — ask first), watch notice → install → reboot → Settings shows 1.0.1; watch internal RAM during download.
